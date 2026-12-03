@@ -13,7 +13,7 @@ RUN npm install --legacy-peer-deps
 COPY . .
 
 # 【重要】Hugging Face Spacesは特殊なユーザー権限で動くため、ファイルへのアクセス権限を付与
-RUN chmod -R 777 /app
+RUN chmod -R 755 /app
 
 # 【重要】Hugging Face Spaces必須のポート番号「7860」に統一
 # Koyebもこの設定を読み取って7860ポートで動いてくれます
